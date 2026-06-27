@@ -1,0 +1,2 @@
+# LCS
+LSC ALGORITHM
